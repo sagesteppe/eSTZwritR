@@ -59,7 +59,7 @@ rc$SuggestedName # name suggestions
 #> [1] "CPN-CGB"
 rc$RegionsCovered # number of random points in each DOI region
 #>   REG_ABB   n
-#> 1     CPN 444
-#> 2     CGB 417
-#> 3     UCB 137
+#> 1     CPN 446
+#> 2     CGB 406
+#> 3     UCB 125
 ```
